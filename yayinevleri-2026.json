@@ -518,34 +518,6 @@
   "kontrol_tarihi": "2026-11-22"
  },
  {
-  "yayinevi": "Perseus Yayınevi",
-  "site": "https://www.perseusyayinevi.com",
-  "sehir": null,
-  "dosya_kabul": "evet",
-  "model": "geleneksel",
-  "basvuru_yolu": "form",
-  "istenen_belgeler": "tam metin (Word veya PDF, maks. 10 MB); kısa özet; sayfa sayısı; hedef okur kitlesi; yazarlık deneyimi",
-  "turler": "roman; öykü; şiir; deneme; çocuk; araştırma-inceleme; akademik; anı; biyografi",
-  "cevap_suresi": "15 gün içinde",
-  "olumsuz_donus_politikasi": "belirtilmemis",
-  "basvuru_sayfasi": "https://www.perseusyayinevi.com/yayinevi-kitap-dosya-basvurusu.html",
-  "kontrol_tarihi": "2026-11-22"
- },
- {
-  "yayinevi": "Theseus Yayınevi",
-  "site": "https://www.theseusyayinevi.com",
-  "sehir": null,
-  "dosya_kabul": "evet",
-  "model": "geleneksel",
-  "basvuru_yolu": "form",
-  "istenen_belgeler": "tam metin (Word veya PDF, maks. 10 MB); kısa özet; sayfa sayısı; hedef okur kitlesi; yazarlık deneyimi",
-  "turler": "roman; öykü; şiir; deneme; çocuk; araştırma-inceleme; akademik; anı; biyografi",
-  "cevap_suresi": "15 gün içinde",
-  "olumsuz_donus_politikasi": "belirtilmemis",
-  "basvuru_sayfasi": "https://www.theseusyayinevi.com/yayinevi-kitap-dosya-basvurusu.html",
-  "kontrol_tarihi": "2026-11-22"
- },
- {
   "yayinevi": "Doruk Yayınları",
   "site": "https://www.dorukyayinlari.com",
   "sehir": "İstanbul",
@@ -879,34 +851,6 @@
   "cevap_suresi": "",
   "olumsuz_donus_politikasi": "belirtilmemis",
   "basvuru_sayfasi": "https://www.dorlionyayinlari.com/yayimlama-paketleri",
-  "kontrol_tarihi": "2026-11-22"
- },
- {
-  "yayinevi": "Elpis Yayınları",
-  "site": "https://www.elpisyayinlari.com",
-  "sehir": null,
-  "dosya_kabul": "evet",
-  "model": "ucretli_veya_yazar_katkili",
-  "basvuru_yolu": "form",
-  "istenen_belgeler": "eser dosyası (Word/PDF); yayın paketi tercihi",
-  "turler": "roman; öykü; şiir; çocuk; araştırma-inceleme; kurgu dışı",
-  "cevap_suresi": "7 gündür",
-  "olumsuz_donus_politikasi": "belirtilmemis",
-  "basvuru_sayfasi": "https://www.elpisyayinlari.com/yayinevi-kitap-dosya-basvurusu.html",
-  "kontrol_tarihi": "2026-11-22"
- },
- {
-  "yayinevi": "Gorgon Yayınevi",
-  "site": "https://www.gorgonyayinevi.com",
-  "sehir": "Ankara",
-  "dosya_kabul": "evet",
-  "model": "ucretli_veya_yazar_katkili",
-  "basvuru_yolu": "form",
-  "istenen_belgeler": "tam metin (Word veya PDF, maks. 10 MB)",
-  "turler": "roman; öykü; çocuk; kurgu dışı",
-  "cevap_suresi": "7 gün içinde",
-  "olumsuz_donus_politikasi": "belirtilmemis",
-  "basvuru_sayfasi": "https://www.gorgonyayinevi.com/yayinevi-kitap-dosya-basvurusu",
   "kontrol_tarihi": "2026-11-22"
  },
  {

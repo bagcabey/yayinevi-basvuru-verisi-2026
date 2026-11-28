@@ -1,6 +1,6 @@
 # Türkiye'de Yayınevlerine Dosya Başvurusu: 72 Yayınevinin Koşulları (2026)
 
-Türkiye'deki 72 yayınevinin dışarıdan kitap dosyası kabul koşullarını derleyen açık veri seti. Her kayıt yayınevinin kendi sitesindeki başvuru sayfasından elle kontrol edildi (kontrol tarihi: 22 Kasım 2026).
+Türkiye'deki 68 yayınevinin dışarıdan kitap dosyası kabul koşullarını derleyen açık veri seti. Her kayıt yayınevinin kendi sitesindeki başvuru sayfasından elle kontrol edildi (kontrol tarihi: 22 Kasım 2026).
 
 **Raporun tamamı ve yöntem:** [Yayınevi Başvuru Raporu 2026 · Editör Bakış](https://www.xn--editrbak-q4a80d0p.com/yayinevi-basvuru-raporu-2026/)
 
@@ -8,15 +8,20 @@ Türkiye'deki 72 yayınevinin dışarıdan kitap dosyası kabul koşullarını d
 
 ## Öne çıkanlar
 
-- 72 yayınevinin **65'i (%90)** dışarıdan dosya kabul ediyor; **14'ü (%19)** ücretli ya da yazar katkılı modelle çalışıyor.
+- 68 yayınevinin **61'i (%90)** dışarıdan dosya kabul ediyor; **12'si (%18)** ücretli ya da yazar katkılı modelle çalışıyor.
 - Dosya kabul edenlerin **23'ü** olumsuz dönüş konusunda kısıt yazıyor: **14'ünde** olumsuz dönüş yapılmıyor (sessizlik ret demek), **9'unda** dönüş var ama gerekçe yok.
 - Geleneksel yayınevlerinde en sık bildirilen cevap süresi **1–3 ay**.
+
+## Sürüm notu
+
+- **28 Kasım 2026:** 4 yayınevi kendi talebiyle veri setinden çıkarıldı; kayıt sayısı 72'den 68'e indi. Rapordaki oranlar 22 Kasım 2026 tarihli 72 kayıtlık ilk sürümden hesaplanmıştır.
+- **22 Kasım 2026:** İlk sürüm (72 kayıt).
 
 ## Dosyalar
 
 | Dosya | İçerik |
 |---|---|
-| `yayinevleri-2026.csv` | 72 kayıt, UTF-8 (Excel uyumlu BOM) |
+| `yayinevleri-2026.csv` | 68 kayıt, UTF-8 (Excel uyumlu BOM) |
 | `yayinevleri-2026.json` | Aynı veri, JSON |
 
 ## Alanlar
